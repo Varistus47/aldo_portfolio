@@ -1,0 +1,21 @@
+.header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.6)), url("../src/assets/bgg1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.skil_icons {
+    height: 30px;
+    width: 30px;
+}
+
+.skills {
+    background-color: azure;
+}
